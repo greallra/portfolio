@@ -103,6 +103,13 @@ export const education = [
 
 export const projects = [
   {
+    name: "NoteDraft",
+    kind: "AI web app",
+    summary: "Therapy notes to clinical notes with Claude.",
+    url: "https://notedraft-beta.vercel.app/",
+    icon: `${base}/projects/notedraft.svg`,
+  },
+  {
     name: "Vocab Frog",
     kind: "iOS app",
     summary: "Vocabulary game, A1 to C2.",
